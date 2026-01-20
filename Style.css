@@ -87,6 +87,10 @@ font-weight: 600;
     margin: 50px;
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 .header-txt{
     width: 50%;
     padding-right: 200px;
